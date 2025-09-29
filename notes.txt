@@ -1,0 +1,4 @@
+npm install express -- > we can create server inside node.js but some limitations are there
+
+git init
+git add .
